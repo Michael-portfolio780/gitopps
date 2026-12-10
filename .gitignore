@@ -1,0 +1,15 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+
+# Kubernetes secrets
+*.secret.yaml
+.env
+
+# Sensitive files
+*.pem
+*.key
